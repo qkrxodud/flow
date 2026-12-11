@@ -1,6 +1,6 @@
 # ADR NNNN — <결정>
 
-상태: 승인 (사용자가 결정, YYYY-MM-DD)
+상태: AI가 제안 (YYYY-MM-DD)
 관련: <spec, domain 경로>
 
 ## 맥락
