@@ -14,10 +14,10 @@
 
 첫 plan의 0번 작업에서 채운다. 비어 있으면 구현을 시작하기 전에 채운다.
 
-- 빌드: `TBD`
-- 전체 테스트: `TBD`
-- 로컬 실행: `TBD`
-- 스모크 체크: `TBD`
+- 빌드: `npm run build`
+- 전체 테스트: `npm run validate && npm run build`
+- 로컬 실행: `npm run dev`
+- 스모크 체크: `npm run preview` 후 ego-lite로 재생·단계 이동 확인
 
 ## 코드
 
